@@ -9,7 +9,7 @@
 
 ### 👨‍💻 About Me
 - 🎓 BIT Student from Nepal 🇳🇵  
-- 💻 Currently learning **React & Frontend Development**  
+- 💻 Currently learning **Backend & DeVops**  
 - 🚀 Goal: Become **Full Stack + DevOps Engineer**  
 - 📧 Email: **milanwagle73@gmail.com**
 
