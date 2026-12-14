@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Milan Wagle
 
-### 🚀 Aspiring DevOps Engineer | Full Stack Developer | Cloud & Automation Enthusiast
+### 🚀 Aspiring DevOps Engineer || Cloud & Automation Enthusiast
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&width=650&lines=Aspiring+DevOps+Engineer;Learning+Docker+%26+Kubernetes;Exploring+AWS+Cloud;Building+CI%2FCD+Pipelines;Automating+with+Linux+%26+GitHub+Actions)
 
