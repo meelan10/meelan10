@@ -73,7 +73,7 @@ I'm a BIT student and developer passionate about software development, cloud com
 | Kubernetes Practice | Container orchestration |
 | Cloud Projects | AWS deployment and infrastructure |
 
----
+------
 
 ## 📊 GitHub Statistics
 
